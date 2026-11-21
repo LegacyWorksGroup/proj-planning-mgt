@@ -17,3 +17,8 @@ _Icon legend: [Values = {{< fa heart >}}]{.cc-value} | [Skills = {{< fa wand-mag
 - [{{< fa square-poll-vertical >}} Drive cycles of continuous improvement and evolution]{.cc-result}
 
 :::
+
+{{< include -subtopic-02.qmd >}}
+
+## Additional Resources
+

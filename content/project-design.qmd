@@ -16,3 +16,9 @@ _Icon legend: [Values = {{< fa heart >}}]{.cc-value} | [Skills = {{< fa wand-mag
 - [{{< fa square-poll-vertical >}} Achieve progress towards goals, mission and vision]{.cc-result}
 
 :::
+
+{{< include -subtopic-01.qmd >}}
+
+## Additional Resources
+
+
